@@ -1,0 +1,11 @@
+column,type,required,note
+timestamp,datetime,yes,form submit time
+name,text,yes,
+phone,text,yes,
+product,text,yes,insurance or loan type
+source,text,yes,website / chatbot / referral
+consent,yes/no,yes,DPDP consent
+employment,text,no,
+status,select,yes,New / Contacted / Quoted / Closed / Lost
+next_followup,date,no,
+notes,text,no,
