@@ -1,0 +1,8 @@
+# .gitignore  (file name: .gitignore)
+.env
+.env.*
+secrets/
+*.key
+*.pem
+*.token
+node_modules/
