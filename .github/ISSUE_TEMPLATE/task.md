@@ -1,4 +1,3 @@
-# .github/ISSUE_TEMPLATE/task.md
 ---
 name: Task
 about: One issue = one piece of work
